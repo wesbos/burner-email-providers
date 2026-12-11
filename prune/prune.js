@@ -14,7 +14,7 @@ const deadPath = `${__dirname}/dead.txt`;
 const alivePath = `${__dirname}/alive.txt`;
 const emailsPath = `${__dirname}/../emails.txt`;
 
-let count = 0; // This can be our start value in casce things break
+let count = 0; // This can be our start value in case things break
 const alive = (await readFile(alivePath, "utf8")).split("\n");
 const dead = (await readFile(deadPath, "utf8")).split("\n");
 const domainTxt = await readFile(emailsPath, "utf8");
